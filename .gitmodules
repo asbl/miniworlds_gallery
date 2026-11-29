@@ -1,0 +1,69 @@
+[submodule "examples/classes_first/angry"]
+	path = examples/classes_first/angry
+	url = git@github.com:asbl/miniworlds-ex-classes-first-angry.git
+[submodule "examples/classes_first/asteroids"]
+	path = examples/classes_first/asteroids
+	url = git@github.com:asbl/miniworlds-ex-classes-first-asteroids.git
+[submodule "examples/classes_first/crazy_machines"]
+	path = examples/classes_first/crazy_machines
+	url = git@github.com:asbl/miniworlds-ex-classes-first-crazy-machines.git
+[submodule "examples/classes_first/flappy"]
+	path = examples/classes_first/flappy
+	url = git@github.com:asbl/miniworlds-ex-classes-first-flappy.git
+[submodule "examples/classes_first/jumpandrun"]
+	path = examples/classes_first/jumpandrun
+	url = git@github.com:asbl/miniworlds-ex-classes-first-jumpandrun.git
+[submodule "examples/classes_first/maze"]
+	path = examples/classes_first/maze
+	url = git@github.com:asbl/miniworlds-ex-classes-first-maze.git
+[submodule "examples/classes_first/pong"]
+	path = examples/classes_first/pong
+	url = git@github.com:asbl/miniworlds-ex-classes-first-pong.git
+[submodule "examples/classes_first/red_baron"]
+	path = examples/classes_first/red_baron
+	url = git@github.com:asbl/miniworlds-ex-classes-first-red-baron.git
+[submodule "examples/classes_first/rpg"]
+	path = examples/classes_first/rpg
+	url = git@github.com:asbl/miniworlds-ex-classes-first-rpg.git
+[submodule "examples/objects_first/aircrafts"]
+	path = examples/objects_first/aircrafts
+	url = git@github.com:asbl/miniworlds-ex-objects-first-aircrafts.git
+[submodule "examples/objects_first/asteroids"]
+	path = examples/objects_first/asteroids
+	url = git@github.com:asbl/miniworlds-ex-objects-first-asteroids.git
+[submodule "examples/objects_first/crazy_machines"]
+	path = examples/objects_first/crazy_machines
+	url = git@github.com:asbl/miniworlds-ex-objects-first-crazy-machines.git
+[submodule "examples/objects_first/dialogs"]
+	path = examples/objects_first/dialogs
+	url = git@github.com:asbl/miniworlds-ex-objects-first-dialogs.git
+[submodule "examples/objects_first/drawing"]
+	path = examples/objects_first/drawing
+	url = git@github.com:asbl/miniworlds-ex-objects-first-drawing.git
+[submodule "examples/objects_first/flappy"]
+	path = examples/objects_first/flappy
+	url = git@github.com:asbl/miniworlds-ex-objects-first-flappy.git
+[submodule "examples/objects_first/geometry_soccer"]
+	path = examples/objects_first/geometry_soccer
+	url = git@github.com:asbl/miniworlds-ex-objects-first-geometry-soccer.git
+[submodule "examples/objects_first/racing"]
+	path = examples/objects_first/racing
+	url = git@github.com:asbl/miniworlds-ex-objects-first-racing.git
+[submodule "examples/objects_first/rpg"]
+	path = examples/objects_first/rpg
+	url = git@github.com:asbl/miniworlds-ex-objects-first-rpg.git
+[submodule "examples/objects_first/solar"]
+	path = examples/objects_first/solar
+	url = git@github.com:asbl/miniworlds-ex-objects-first-solar.git
+[submodule "examples/objects_first/top_down_geometry_shooter"]
+	path = examples/objects_first/top_down_geometry_shooter
+	url = git@github.com:asbl/miniworlds-ex-objects-first-top-down-geometry-shooter.git
+[submodule "examples/processing/processing"]
+	path = examples/processing/processing
+	url = git@github.com:asbl/miniworlds-ex-processing.git
+[submodule "examples/pyodide/pyodide"]
+	path = examples/pyodide/pyodide
+	url = git@github.com:asbl/miniworlds-ex-pyodide.git
+[submodule "examples/snippets/snippets"]
+	path = examples/snippets/snippets
+	url = git@github.com:asbl/miniworlds-ex-snippets.git
