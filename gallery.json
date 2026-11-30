@@ -1,97 +1,97 @@
 {
   "generated_by": "scripts/split_examples.py",
   "source": "https://github.com/asbl/miniworlds_examples",
-  "source_commit": "661c868ee6330823b3c64006487a70c884996055",
+  "source_commit": "ae6c5529cdf88aaef73ea865ae99fce6ecabec74",
   "examples": [
     {
       "name": "miniworlds-ex-classes-first-angry",
-      "title": "angry",
+      "title": "Angry Birds",
       "category": "classes_first",
       "path": "examples/classes_first/angry",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-angry.git",
-      "commit": "c588f25375dc5d41c6e362a8344ce4586c52732b",
+      "commit": "c868c055f4abfb4424da6ac971097511ea0e7565",
       "license": "CC BY-NC",
-      "description": "Beispiel „angry“ (Kategorie classes_first) aus miniworlds_examples"
+      "description": "Beispiel „Angry Birds“ (Kategorie classes_first) aus miniworlds_examples"
     },
     {
       "name": "miniworlds-ex-classes-first-asteroids",
-      "title": "asteroids",
+      "title": "Asteroids",
       "category": "classes_first",
       "path": "examples/classes_first/asteroids",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-asteroids.git",
-      "commit": "4c3c4887063b8b40b6f0e14959cab51e3103c550",
+      "commit": "8d85e55eaf83d16270acf12fd4ee74a1daa541a0",
       "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „asteroids“ (Kategorie classes_first) aus miniworlds_examples"
+      "description": "Beispiel „Asteroids“ (Kategorie classes_first) aus miniworlds_examples"
     },
     {
       "name": "miniworlds-ex-classes-first-crazy-machines",
-      "title": "crazy machines",
+      "title": "Crazy Machines",
       "category": "classes_first",
       "path": "examples/classes_first/crazy_machines",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-crazy-machines.git",
-      "commit": "6c57e04e0b0b2fc85ea63e2e4785e59b742d75ea",
+      "commit": "c25b9c9c80b2f0c275143d92d5a92f8ecd5f12dc",
       "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „crazy machines“ (Kategorie classes_first) aus miniworlds_examples"
+      "description": "Beispiel „Crazy Machines“ (Kategorie classes_first) aus miniworlds_examples"
     },
     {
       "name": "miniworlds-ex-classes-first-flappy",
-      "title": "flappy",
+      "title": "Flappy Bird",
       "category": "classes_first",
       "path": "examples/classes_first/flappy",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-flappy.git",
-      "commit": "6fcf80d3bb720487421ce43ff1fe7faa61dd1d4f",
+      "commit": "bb9c8cb5105a9efeaa233c4b8423b3cb5c848d0b",
       "license": "CC BY-NC",
-      "description": "Beispiel „flappy“ (Kategorie classes_first) aus miniworlds_examples"
+      "description": "Beispiel „Flappy Bird“ (Kategorie classes_first) aus miniworlds_examples"
     },
     {
       "name": "miniworlds-ex-classes-first-jumpandrun",
-      "title": "jumpandrun",
+      "title": "Jump & Run",
       "category": "classes_first",
       "path": "examples/classes_first/jumpandrun",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-jumpandrun.git",
-      "commit": "4facd87fab42095b2bfef1f69d7884ba7634f7cb",
+      "commit": "14006337b912023b1eb205be1494edb2eb4f653d",
       "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „jumpandrun“ (Kategorie classes_first) aus miniworlds_examples"
+      "description": "Beispiel „Jump & Run“ (Kategorie classes_first) aus miniworlds_examples"
     },
     {
       "name": "miniworlds-ex-classes-first-maze",
-      "title": "maze",
+      "title": "Maze",
       "category": "classes_first",
       "path": "examples/classes_first/maze",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-maze.git",
-      "commit": "71b8b146541f9569bc6e66a94eda3e4a4cea57f5",
+      "commit": "73958f17cb31ad0561b041d97644e54f21786323",
       "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „maze“ (Kategorie classes_first) aus miniworlds_examples"
+      "description": "Beispiel „Maze“ (Kategorie classes_first) aus miniworlds_examples"
     },
     {
       "name": "miniworlds-ex-classes-first-pong",
-      "title": "pong",
+      "title": "Pong",
       "category": "classes_first",
       "path": "examples/classes_first/pong",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-pong.git",
-      "commit": "6e4fcb264d5bbb52bfcc37055935ae900345f161",
+      "commit": "e8f69d96514e3ca5bcad0ff461d7088c975f92ca",
       "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „pong“ (Kategorie classes_first) aus miniworlds_examples"
+      "description": "Beispiel „Pong“ (Kategorie classes_first) aus miniworlds_examples"
     },
     {
       "name": "miniworlds-ex-classes-first-red-baron",
-      "title": "red baron",
+      "title": "Red Baron",
       "category": "classes_first",
       "path": "examples/classes_first/red_baron",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-red-baron.git",
-      "commit": "d0137a1c31c3fa7d0e89526842c7d9e1adf7b270",
+      "commit": "0e6e0df9a384f22d2f870cdf89d4b250f2e50177",
       "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „red baron“ (Kategorie classes_first) aus miniworlds_examples"
+      "description": "Beispiel „Red Baron“ (Kategorie classes_first) aus miniworlds_examples"
     },
     {
       "name": "miniworlds-ex-classes-first-rpg",
-      "title": "rpg",
+      "title": "RPG",
       "category": "classes_first",
       "path": "examples/classes_first/rpg",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-rpg.git",
-      "commit": "89450ee590faf0efa61f8303f8679bd5bfa5cb21",
+      "commit": "f273ba8af787aec9a2489ebfa1fb6237f7dc6008",
       "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „rpg“ (Kategorie classes_first) aus miniworlds_examples"
+      "description": "Beispiel „RPG“ (Kategorie classes_first) aus miniworlds_examples"
     },
     {
       "name": "miniworlds-ex-objects-first-aircrafts",
@@ -99,7 +99,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/aircrafts",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-aircrafts.git",
-      "commit": "5da1bb7dca0158ffeadc0559bd0276a46e6e108d",
+      "commit": "e1002d87cd33e9e43ebc96a9c3f96eb3043a607b",
       "license": "siehe LICENSE.md im Repo",
       "description": "Beispiel „aircrafts“ (Kategorie objects_first) aus miniworlds_examples"
     },
@@ -109,7 +109,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/asteroids",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-asteroids.git",
-      "commit": "ce024c1a06c3d6b0c3619022514b79d28f9c0c7a",
+      "commit": "2757fe538f5b6697cc7b0a195e9c979c3717773a",
       "license": "siehe LICENSE.md im Repo",
       "description": "Beispiel „asteroids“ (Kategorie objects_first) aus miniworlds_examples"
     },
@@ -119,7 +119,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/crazy_machines",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-crazy-machines.git",
-      "commit": "86dadc5f7cb8ea0fe29b32d25770bdbef8da8cda",
+      "commit": "05c458292e3ef542d7bf44b86b0f6202e3c65399",
       "license": "siehe LICENSE.md im Repo",
       "description": "Beispiel „crazy machines“ (Kategorie objects_first) aus miniworlds_examples"
     },
@@ -129,7 +129,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/dialogs",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-dialogs.git",
-      "commit": "67c63c3d2eaf0d0181fe93dc0b61bcde3cd6127f",
+      "commit": "1776726338243f8a113783d62a41b0b6e932c309",
       "license": "siehe LICENSE.md im Repo",
       "description": "Beispiel „dialogs“ (Kategorie objects_first) aus miniworlds_examples"
     },
@@ -139,7 +139,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/drawing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-drawing.git",
-      "commit": "dacf30bcec3b38fae98ea956a8d7f3c1b8a6ad86",
+      "commit": "c7f689c043b5652279f06b8d872caf01fb3068df",
       "license": "siehe LICENSE.md im Repo",
       "description": "Beispiel „drawing“ (Kategorie objects_first) aus miniworlds_examples"
     },
@@ -149,7 +149,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/flappy",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-flappy.git",
-      "commit": "ed0d3fd488810a778ed2fd3882c2fb72ce74d086",
+      "commit": "718d811984cf3a17fdc59ddbc2957b35132a6a8e",
       "license": "CC BY-NC",
       "description": "Beispiel „flappy“ (Kategorie objects_first) aus miniworlds_examples"
     },
@@ -159,7 +159,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/geometry_soccer",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-geometry-soccer.git",
-      "commit": "54c6186b9191c04e973e14b1165d08c469235eb6",
+      "commit": "52442527c73ccf9bca006e3acf072ae65c791b6c",
       "license": "siehe LICENSE.md im Repo",
       "description": "Beispiel „geometry soccer“ (Kategorie objects_first) aus miniworlds_examples"
     },
@@ -169,7 +169,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/racing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-racing.git",
-      "commit": "32865f73743ad8350af8d898fb0ed1a2e3b9efb4",
+      "commit": "8d1ba8a2f149378689481dac9ebcdfc672aafef1",
       "license": "siehe LICENSE.md im Repo",
       "description": "Beispiel „racing“ (Kategorie objects_first) aus miniworlds_examples"
     },
@@ -179,7 +179,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/rpg",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-rpg.git",
-      "commit": "d8c5c32096916ec411f41cf2a1f1b9bcfff79dab",
+      "commit": "df2168edc4da2b8e16bb2a80be8e748401c65581",
       "license": "siehe LICENSE.md im Repo",
       "description": "Beispiel „rpg“ (Kategorie objects_first) aus miniworlds_examples"
     },
@@ -189,7 +189,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/solar",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-solar.git",
-      "commit": "731d42ac7f77383771294322ea56c62147a2e3af",
+      "commit": "8e4fd2c8c5517c69fc64cfab39ec7326c9ed72f3",
       "license": "siehe LICENSE.md im Repo",
       "description": "Beispiel „solar“ (Kategorie objects_first) aus miniworlds_examples"
     },
@@ -199,19 +199,19 @@
       "category": "objects_first",
       "path": "examples/objects_first/top_down_geometry_shooter",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-top-down-geometry-shooter.git",
-      "commit": "2d8fd06397d27ca1e0ae6e52b539b976ac6ea196",
+      "commit": "cca927f4026a91aa00d54c8837b2e47907342d9a",
       "license": "siehe LICENSE.md im Repo",
       "description": "Beispiel „top down geometry shooter“ (Kategorie objects_first) aus miniworlds_examples"
     },
     {
       "name": "miniworlds-ex-processing",
-      "title": "processing",
+      "title": "Processing-Beispiele",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "1065085711775d61a273296c511a8ed346fa3997",
+      "commit": "a165aef53fd1db20d5f22786ce6cc167a6b560b1",
       "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „processing“ (Kategorie processing) aus miniworlds_examples"
+      "description": "Beispiel „Processing-Beispiele“ (Kategorie processing) aus miniworlds_examples"
     }
   ]
 }
