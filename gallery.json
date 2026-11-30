@@ -212,26 +212,6 @@
       "commit": "1065085711775d61a273296c511a8ed346fa3997",
       "license": "siehe LICENSE.md im Repo",
       "description": "Beispiel „processing“ (Kategorie processing) aus miniworlds_examples"
-    },
-    {
-      "name": "miniworlds-ex-pyodide",
-      "title": "pyodide",
-      "category": "pyodide",
-      "path": "examples/pyodide/pyodide",
-      "repo_url": "https://github.com/asbl/miniworlds-ex-pyodide.git",
-      "commit": "03a6b565788d1b6eb0d917d523e17ccb955186cc",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „pyodide“ (Kategorie pyodide) aus miniworlds_examples"
-    },
-    {
-      "name": "miniworlds-ex-snippets",
-      "title": "snippets",
-      "category": "snippets",
-      "path": "examples/snippets/snippets",
-      "repo_url": "https://github.com/asbl/miniworlds-ex-snippets.git",
-      "commit": "8acf578b0f3c2243608d81ddf6497398ba710018",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „snippets“ (Kategorie snippets) aus miniworlds_examples"
     }
   ]
 }

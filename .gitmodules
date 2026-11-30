@@ -61,9 +61,3 @@
 [submodule "examples/processing/processing"]
 	path = examples/processing/processing
 	url = https://github.com/asbl/miniworlds-ex-processing.git
-[submodule "examples/pyodide/pyodide"]
-	path = examples/pyodide/pyodide
-	url = https://github.com/asbl/miniworlds-ex-pyodide.git
-[submodule "examples/snippets/snippets"]
-	path = examples/snippets/snippets
-	url = https://github.com/asbl/miniworlds-ex-snippets.git
