@@ -10,8 +10,14 @@
       "path": "examples/classes_first/angry",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-angry.git",
       "commit": "a26cb74be52243db64a72ed2e86ad4a843270941",
-      "license": "CC BY-NC",
-      "description": "Beispiel „Angry Birds“ (Kategorie classes_first) aus miniworlds_examples"
+      "license": "CC-BY-NC-4.0",
+      "description": "Ziele mit einer Schleuder auf Kisten. Eigene Klassen verbinden Flugbahn, Kollisionen und Physikobjekte.",
+      "tags": [
+        "spiel",
+        "physik",
+        "klassen",
+        "schwer"
+      ]
     },
     {
       "name": "miniworlds-ex-classes-first-asteroids",
@@ -20,8 +26,14 @@
       "path": "examples/classes_first/asteroids",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-asteroids.git",
       "commit": "8ed7db8a9d52780ac3eb657d5979463c4e6c6a83",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „Asteroids“ (Kategorie classes_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Steuere ein Raumschiff, weiche Asteroiden aus und zerlege sie mit Laserschüssen. Schiff, Asteroiden und Laser haben eigene Klassen.",
+      "tags": [
+        "spiel",
+        "kollisionen",
+        "klassen",
+        "schwer"
+      ]
     },
     {
       "name": "miniworlds-ex-classes-first-crazy-machines",
@@ -30,8 +42,14 @@
       "path": "examples/classes_first/crazy_machines",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-crazy-machines.git",
       "commit": "c3c5d33e97326a407168469e229ffb83949f16dd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „Crazy Machines“ (Kategorie classes_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Baue Reaktionsketten aus Kugeln, Rädern und Gelenken. Objektfabriken und ein Levelmanager organisieren die Physikrätsel.",
+      "tags": [
+        "spiel",
+        "physik",
+        "klassen",
+        "schwer"
+      ]
     },
     {
       "name": "miniworlds-ex-classes-first-flappy",
@@ -40,8 +58,14 @@
       "path": "examples/classes_first/flappy",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-flappy.git",
       "commit": "3e4b5f229dcd104d01f3c1a24b3149ecd9228805",
-      "license": "CC BY-NC",
-      "description": "Beispiel „Flappy Bird“ (Kategorie classes_first) aus miniworlds_examples"
+      "license": "CC-BY-NC-4.0",
+      "description": "Halte einen Vogel durch Tastendruck in der Luft und weiche Röhren aus. Vogel und Röhren sind eigene Klassen.",
+      "tags": [
+        "spiel",
+        "kollisionen",
+        "klassen",
+        "mittel"
+      ]
     },
     {
       "name": "miniworlds-ex-classes-first-jumpandrun",
@@ -50,8 +74,14 @@
       "path": "examples/classes_first/jumpandrun",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-jumpandrun.git",
       "commit": "23ff0702822b370d3e11d85244c0a52fc64a0e22",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „Jump & Run“ (Kategorie classes_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Laufe und springe durch ein seitlich scrollendes Level. Die Spielerklasse bündelt Eingabe und Bewegung.",
+      "tags": [
+        "spiel",
+        "bewegung",
+        "klassen",
+        "schwer"
+      ]
     },
     {
       "name": "miniworlds-ex-classes-first-maze",
@@ -60,8 +90,14 @@
       "path": "examples/classes_first/maze",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-maze.git",
       "commit": "e77b9a88abe6d3038912b6931d0ec39c328b9c4a",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „Maze“ (Kategorie classes_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Sammle Schlüssel, öffne Türen und weiche Gegnern aus. Das Labyrinth verwendet eine kachelbasierte Welt.",
+      "tags": [
+        "spiel",
+        "kacheln",
+        "klassen",
+        "mittel"
+      ]
     },
     {
       "name": "miniworlds-ex-classes-first-pong",
@@ -70,8 +106,14 @@
       "path": "examples/classes_first/pong",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-pong.git",
       "commit": "744af00e464f703a1bfe46b99858d91b768da128",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „Pong“ (Kategorie classes_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Halte einen Ball mit Schlägern im Feld. Ball, Schläger und Spielfeldränder sind eigene Klassen.",
+      "tags": [
+        "spiel",
+        "kollisionen",
+        "klassen",
+        "mittel"
+      ]
     },
     {
       "name": "miniworlds-ex-classes-first-red-baron",
@@ -80,8 +122,14 @@
       "path": "examples/classes_first/red_baron",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-red-baron.git",
       "commit": "92cbc5d9371bebb58d4f122098bdbe8587d4945e",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „Red Baron“ (Kategorie classes_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Steuere ein Flugzeug und schieße auf Gegner. Flugzeuge und Projektile kapseln ihr Verhalten in eigenen Klassen.",
+      "tags": [
+        "spiel",
+        "kollisionen",
+        "klassen",
+        "mittel"
+      ]
     },
     {
       "name": "miniworlds-ex-classes-first-rpg",
@@ -90,118 +138,187 @@
       "path": "examples/classes_first/rpg",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-rpg.git",
       "commit": "2fcaab5ef3b89bc9c3887a94b0f8f76634eba304",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „RPG“ (Kategorie classes_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Erkunde eine Kachelwelt mit Türen, Fackeln und Feuerstellen. Eigene Actor-Klassen modellieren die Interaktionen.",
+      "tags": [
+        "spiel",
+        "kacheln",
+        "klassen",
+        "schwer"
+      ]
     },
     {
       "name": "miniworlds-ex-objects-first-aircrafts",
-      "title": "aircrafts",
+      "title": "Aircrafts",
       "category": "objects_first",
       "path": "examples/objects_first/aircrafts",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-aircrafts.git",
       "commit": "c168d00f4414aaafe7382a4c04dabe2081937e33",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „aircrafts“ (Kategorie objects_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Steuere ein Flugzeug, weiche Gegnern aus und feuere mit der Tastatur. Registrierte Ereignisse steuern Schüsse und Treffer.",
+      "tags": [
+        "spiel",
+        "tastatur",
+        "kollisionen",
+        "mittel"
+      ]
     },
     {
       "name": "miniworlds-ex-objects-first-asteroids",
-      "title": "asteroids",
+      "title": "Asteroids",
       "category": "objects_first",
       "path": "examples/objects_first/asteroids",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-asteroids.git",
       "commit": "793df3161ac30a008fee54a51fae26d379820c07",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „asteroids“ (Kategorie objects_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Drehe und beschleunige ein Raumschiff mit der Tastatur. Zerstöre Asteroiden mit Laserschüssen.",
+      "tags": [
+        "spiel",
+        "bewegung",
+        "kollisionen",
+        "schwer"
+      ]
     },
     {
       "name": "miniworlds-ex-objects-first-crazy-machines",
-      "title": "crazy machines",
+      "title": "Crazy Machines",
       "category": "objects_first",
       "path": "examples/objects_first/crazy_machines",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-crazy-machines.git",
       "commit": "8b2df19ccfa11ff85d75c38064dad044d7676308",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „crazy machines“ (Kategorie objects_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Zeichne mit der Maus bis zu drei Linien und leite damit eine Kugel zum Ziel.",
+      "tags": [
+        "spiel",
+        "physik",
+        "maus",
+        "schwer"
+      ]
     },
     {
       "name": "miniworlds-ex-objects-first-dialogs",
-      "title": "dialogs",
+      "title": "Dialoge",
       "category": "objects_first",
       "path": "examples/objects_first/dialogs",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-dialogs.git",
       "commit": "cb0832b6f950eed81ecd677bcb94c9edbebfbaf3",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „dialogs“ (Kategorie objects_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Öffne Ja-Nein-Dialoge, Auswahllisten und Texteingaben. Die Antworten steuern den Ablauf.",
+      "tags": [
+        "dialoge",
+        "events",
+        "mittel"
+      ]
     },
     {
       "name": "miniworlds-ex-objects-first-drawing",
-      "title": "drawing",
+      "title": "Zeichnen",
       "category": "objects_first",
       "path": "examples/objects_first/drawing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-drawing.git",
       "commit": "fa99a8cd29be07574012dbd1b6995f6a0d51c431",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „drawing“ (Kategorie objects_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Zeichne mit gedrückter Maustaste und wechsle die Farbe über die Palette.",
+      "tags": [
+        "grafik",
+        "maus",
+        "leicht"
+      ]
     },
     {
       "name": "miniworlds-ex-objects-first-flappy",
-      "title": "flappy",
+      "title": "Flappy Bird",
       "category": "objects_first",
       "path": "examples/objects_first/flappy",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-flappy.git",
       "commit": "c3d41081e1b9b1d232876a272265ee450d49fc1f",
-      "license": "CC BY-NC",
-      "description": "Beispiel „flappy“ (Kategorie objects_first) aus miniworlds_examples"
+      "license": "CC-BY-NC-4.0",
+      "description": "Steuere einen Vogel durch Röhren. Ereignisse regeln Auftrieb, Kollisionen und Spielende.",
+      "tags": [
+        "spiel",
+        "tastatur",
+        "kollisionen",
+        "mittel"
+      ]
     },
     {
       "name": "miniworlds-ex-objects-first-geometry-soccer",
-      "title": "geometry soccer",
+      "title": "Geometry Soccer",
       "category": "objects_first",
       "path": "examples/objects_first/geometry_soccer",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-geometry-soccer.git",
       "commit": "1e3a08e30a26c3ca096e3caf3271986529d4cd09",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „geometry soccer“ (Kategorie objects_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Drehe und bewege eine Spielfigur mit W, A und D und stoße den Ball in einer Physikwelt an.",
+      "tags": [
+        "spiel",
+        "physik",
+        "tastatur",
+        "leicht"
+      ]
     },
     {
       "name": "miniworlds-ex-objects-first-racing",
-      "title": "racing",
+      "title": "Racing",
       "category": "objects_first",
       "path": "examples/objects_first/racing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-racing.git",
       "commit": "a1f978dd06769f866896d2276eee140278079bd7",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „racing“ (Kategorie objects_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Fahre mit einem Geschwindigkeitsvektor über einen Kachelkurs und passiere die Kontrollpunkte.",
+      "tags": [
+        "spiel",
+        "vektoren",
+        "kacheln",
+        "schwer"
+      ]
     },
     {
       "name": "miniworlds-ex-objects-first-rpg",
-      "title": "rpg",
+      "title": "RPG",
       "category": "objects_first",
       "path": "examples/objects_first/rpg",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-rpg.git",
       "commit": "027bac5bb1c6199382bc3ee004795811260e6bc0",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „rpg“ (Kategorie objects_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Sammle Fackeln, öffne Türen und entzünde ein Feuer. Nachrichten und Dialoge verbinden die Aktionen.",
+      "tags": [
+        "spiel",
+        "kacheln",
+        "dialoge",
+        "schwer"
+      ]
     },
     {
       "name": "miniworlds-ex-objects-first-solar",
-      "title": "solar",
+      "title": "Sonnensystem",
       "category": "objects_first",
       "path": "examples/objects_first/solar",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-solar.git",
       "commit": "8cc51b741764de9a1245c22980030eaddef0c25f",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „solar“ (Kategorie objects_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Lass viele Kreise um eine Sonne laufen. Ein senkrechter Vektor bestimmt in jedem Frame die Laufrichtung.",
+      "tags": [
+        "animation",
+        "vektoren",
+        "mittel"
+      ]
     },
     {
       "name": "miniworlds-ex-objects-first-top-down-geometry-shooter",
-      "title": "top down geometry shooter",
+      "title": "Top-down Geometry Shooter",
       "category": "objects_first",
       "path": "examples/objects_first/top_down_geometry_shooter",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-top-down-geometry-shooter.git",
       "commit": "3519bc8472e6437650c6de5fab9900fb610806fe",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Beispiel „top down geometry shooter“ (Kategorie objects_first) aus miniworlds_examples"
+      "license": "MIT",
+      "description": "Steuere ein Dreieck mit WASD und feuere mit der Leertaste auf heranrückende Kreise.",
+      "tags": [
+        "spiel",
+        "vektoren",
+        "kollisionen",
+        "schwer"
+      ]
     },
     {
       "name": "miniworlds-ex-processing-01",
@@ -210,12 +327,14 @@
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „01 · Erste Welt“",
-      "repo_path": "01.py",
+      "license": "MIT",
+      "description": "Erstellt eine leere World und startet das Programm mit world.run().",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "01.py"
     },
     {
       "name": "miniworlds-ex-processing-02",
@@ -224,12 +343,14 @@
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „02 · Punkt“",
-      "repo_path": "02.py",
+      "license": "MIT",
+      "description": "Setzt mit Point einen Punkt an die Koordinaten (10, 10).",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "02.py"
     },
     {
       "name": "miniworlds-ex-processing-03",
@@ -238,54 +359,62 @@
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „03 · Linie“",
-      "repo_path": "03.py",
+      "license": "MIT",
+      "description": "Zeichnet mit Line eine Strecke zwischen zwei Koordinaten.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "03.py"
     },
     {
       "name": "miniworlds-ex-processing-04-circle",
-      "title": "04 · Ircle",
+      "title": "04 · Circle",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „04 · Ircle“",
-      "repo_path": "04_circle.py",
+      "license": "MIT",
+      "description": "Zeichnet mit Circle einen Kreis in der Weltmitte.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "04_circle.py"
     },
     {
       "name": "miniworlds-ex-processing-05-rectangle",
-      "title": "05 · Ectangle",
+      "title": "05 · Rectangle",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „05 · Ectangle“",
-      "repo_path": "05_rectangle.py",
+      "license": "MIT",
+      "description": "Zeichnet mit Rectangle ein Rechteck aus Position, Breite und Höhe.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "05_rectangle.py"
     },
     {
       "name": "miniworlds-ex-processing-06-ellipse",
-      "title": "06 · Llipse",
+      "title": "06 · Ellipse",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „06 · Llipse“",
-      "repo_path": "06_ellipse.py",
+      "license": "MIT",
+      "description": "Zeichnet mit Ellipse eine Form, deren Breite und Höhe sich unterscheiden.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "06_ellipse.py"
     },
     {
       "name": "miniworlds-ex-processing-07-ellipse-from-center",
@@ -294,390 +423,462 @@
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „07 · Ellipse vom Mittelpunkt“",
-      "repo_path": "07_ellipse from_center.py",
+      "license": "MIT",
+      "description": "Platziert eine Ellipse mit Ellipse.from_center() über ihren Mittelpunkt.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "koordinaten",
+        "leicht"
+      ],
+      "repo_path": "07_ellipse from_center.py"
     },
     {
       "name": "miniworlds-ex-processing-08-arc",
-      "title": "08 · Rc",
+      "title": "08 · Arc",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „08 · Rc“",
-      "repo_path": "08_arc.py",
+      "license": "MIT",
+      "description": "Zeichnet mit Arc.from_center() einen Kreisbogen zwischen zwei Winkeln.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "08_arc.py"
     },
     {
       "name": "miniworlds-ex-processing-09-triangle",
-      "title": "09 · Riangle",
+      "title": "09 · Triangle",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „09 · Riangle“",
-      "repo_path": "09_triangle.py",
+      "license": "MIT",
+      "description": "Zeichnet mit Triangle ein Dreieck aus drei Eckpunkten und färbt es gelb.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "09_triangle.py"
     },
     {
       "name": "miniworlds-ex-processing-10-polygon",
-      "title": "10 · Olygon",
+      "title": "10 · Polygon",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „10 · Olygon“",
-      "repo_path": "10_polygon.py",
+      "license": "MIT",
+      "description": "Übergibt Polygon eine Liste mit den Koordinaten der Eckpunkte.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "10_polygon.py"
     },
     {
       "name": "miniworlds-ex-processing-11-color",
-      "title": "11 · Olor",
+      "title": "11 · Color",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „11 · Olor“",
-      "repo_path": "11_color.py",
+      "license": "MIT",
+      "description": "Färbt drei Rechtecke mit RGB-Werten rot, grün und blau.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "farben",
+        "leicht"
+      ],
+      "repo_path": "11_color.py"
     },
     {
       "name": "miniworlds-ex-processing-12-border",
-      "title": "12 · Order",
+      "title": "12 · Border",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „12 · Order“",
-      "repo_path": "12_border.py",
+      "license": "MIT",
+      "description": "Zeichnet Umrandungen und verändert Farbe und Dicke des Randes.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "farben",
+        "leicht"
+      ],
+      "repo_path": "12_border.py"
     },
     {
       "name": "miniworlds-ex-processing-13-board",
-      "title": "13 · Oard",
+      "title": "13 · Board",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „13 · Oard“",
-      "repo_path": "13_board.py",
+      "license": "MIT",
+      "description": "Setzt die Weltgröße und zeichnet ein gelb umrandetes Rechteck auf weißem Hintergrund.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "13_board.py"
     },
     {
       "name": "miniworlds-ex-processing-14-house",
-      "title": "14 · Ouse",
+      "title": "14 · House",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „14 · Ouse“",
-      "repo_path": "14_house.py",
+      "license": "MIT",
+      "description": "Zeichnet eine rote Hauswand mit gelber Umrandung.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "formen",
+        "leicht"
+      ],
+      "repo_path": "14_house.py"
     },
     {
       "name": "miniworlds-ex-processing-15-house2",
-      "title": "15 · Ouse2",
+      "title": "15 · House2",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „15 · Ouse2“",
-      "repo_path": "15_house2.py",
+      "license": "MIT",
+      "description": "Kombiniert ein Rechteck und ein Dreieck zu einem Haus mit Dach.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "formen",
+        "leicht"
+      ],
+      "repo_path": "15_house2.py"
     },
     {
       "name": "miniworlds-ex-processing-16-setupact",
-      "title": "16 · Etupact",
+      "title": "16 · Setupact",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „16 · Etupact“",
-      "repo_path": "16_setupact.py",
+      "license": "MIT",
+      "description": "Gibt beim Start und in der Schleife Meldungen aus, um on_setup() und act() zu zeigen.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "animation",
+        "leicht"
+      ],
+      "repo_path": "16_setupact.py"
     },
     {
       "name": "miniworlds-ex-processing-17-framerate",
-      "title": "17 · Ramerate",
+      "title": "17 · Framerate",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „17 · Ramerate“",
-      "repo_path": "17_framerate.py",
+      "license": "MIT",
+      "description": "Setzt Bildrate und Ausführungstakt und gibt den aktuellen Frame aus.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "animation",
+        "mittel"
+      ],
+      "repo_path": "17_framerate.py"
     },
     {
       "name": "miniworlds-ex-processing-18-indentation",
-      "title": "18 · Ndentation",
+      "title": "18 · Indentation",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „18 · Ndentation“",
-      "repo_path": "18_indentation.py",
+      "license": "MIT",
+      "description": "Zeigt mit print(), welche Anweisungen zu den eingerückten Funktionsblöcken gehören.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "programmierung",
+        "funktionen",
+        "leicht"
+      ],
+      "repo_path": "18_indentation.py"
     },
     {
       "name": "miniworlds-ex-processing-19-mousepos",
-      "title": "19 · Ousepos",
+      "title": "19 · Mousepos",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „19 · Ousepos“",
-      "repo_path": "19_mousepos.py",
+      "license": "MIT",
+      "description": "Lässt einen halbtransparenten Kreis dem Mauszeiger folgen.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "maus",
+        "leicht"
+      ],
+      "repo_path": "19_mousepos.py"
     },
     {
       "name": "miniworlds-ex-processing-20-lines",
-      "title": "20 · Ines",
+      "title": "20 · Lines",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „20 · Ines“",
-      "repo_path": "20_lines.py",
+      "license": "MIT",
+      "description": "Verbindet die Mausposition mit dem vorherigen Punkt und zeichnet eine Linie.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "maus",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "20_lines.py"
     },
     {
       "name": "miniworlds-ex-processing-21-keyboard",
-      "title": "21 · Eyboard",
+      "title": "21 · Keyboard",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „21 · Eyboard“",
-      "repo_path": "21_keyboard.py",
+      "license": "MIT",
+      "description": "Zeichnet beim Drücken von A oder B eine rote oder grüne Ellipse.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "tastatur",
+        "events",
+        "leicht"
+      ],
+      "repo_path": "21_keyboard.py"
     },
     {
       "name": "miniworlds-ex-processing-21-mousepressed",
-      "title": "21 · Ousepressed",
+      "title": "21 · Mousepressed",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „21 · Ousepressed“",
-      "repo_path": "21_mousepressed.py",
+      "license": "MIT",
+      "description": "Zeichnet Ellipsen am Mauszeiger und setzt per Links- oder Rechtsklick die Farbe der Welt.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "maus",
+        "events",
+        "leicht"
+      ],
+      "repo_path": "21_mousepressed.py"
     },
     {
       "name": "miniworlds-ex-processing-22-random",
-      "title": "22 · Andom",
+      "title": "22 · Random",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „22 · Andom“",
-      "repo_path": "22_random.py",
+      "license": "MIT",
+      "description": "Zeichnet beim Drücken von A eine Ellipse in einer zufälligen RGB-Farbe.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "zufall",
+        "leicht"
+      ],
+      "repo_path": "22_random.py"
     },
     {
       "name": "miniworlds-ex-processing-23-datatypes",
-      "title": "23 · Atatypes",
+      "title": "23 · Datatypes",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „23 · Atatypes“",
-      "repo_path": "23_datatypes.py",
+      "license": "MIT",
+      "description": "Gibt mit type() die Typen eines Strings, eines Line-Objekts und einer Ganzzahl aus.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "programmierung",
+        "leicht"
+      ],
+      "repo_path": "23_datatypes.py"
     },
     {
       "name": "miniworlds-ex-processing-24-position",
-      "title": "24 · Osition",
+      "title": "24 · Position",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „24 · Osition“",
-      "repo_path": "24_position.py",
+      "license": "MIT",
+      "description": "Ändert mit A und D die x-Koordinate eines Kreises.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "koordinaten",
+        "leicht"
+      ],
+      "repo_path": "24_position.py"
     },
     {
       "name": "miniworlds-ex-processing-26-globallocal1",
-      "title": "26 · Loballocal1",
+      "title": "26 · Globallocal1",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „26 · Loballocal1“",
-      "repo_path": "26_globallocal1.py",
+      "license": "MIT",
+      "description": "Liest beim Drücken von A eine außerhalb der Funktion definierte Variable.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "programmierung",
+        "mittel"
+      ],
+      "repo_path": "26_globallocal1.py"
     },
     {
       "name": "miniworlds-ex-processing-26-globallocal2",
-      "title": "26 · Loballocal2",
+      "title": "26 · Globallocal2",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „26 · Loballocal2“",
-      "repo_path": "26_globallocal2.py",
+      "license": "MIT",
+      "description": "Erhöht beim Drücken von A mit global den Wert einer außerhalb der Funktion definierten Variable.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "programmierung",
+        "mittel"
+      ],
+      "repo_path": "26_globallocal2.py"
     },
     {
       "name": "miniworlds-ex-processing-27-moving",
-      "title": "27 · Oving",
+      "title": "27 · Moving",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „27 · Oving“",
-      "repo_path": "27_moving.py",
+      "license": "MIT",
+      "description": "Erhöht in jedem Frame die x-Koordinate eines Kreises um eins.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "animation",
+        "bewegung",
+        "leicht"
+      ],
+      "repo_path": "27_moving.py"
     },
     {
       "name": "miniworlds-ex-processing-28-moving-modulo",
-      "title": "28 · Oving modulo",
+      "title": "28 · Moving modulo",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „28 · Oving modulo“",
-      "repo_path": "28_moving_modulo.py",
+      "license": "MIT",
+      "description": "Setzt einen Kreis am rechten Rand mit dem Modulo-Operator wieder nach links.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "animation",
+        "bewegung",
+        "mittel"
+      ],
+      "repo_path": "28_moving_modulo.py"
     },
     {
       "name": "miniworlds-ex-processing-29-star",
-      "title": "29 · Tar",
+      "title": "29 · Star",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „29 · Tar“",
-      "repo_path": "29_star.py",
+      "license": "MIT",
+      "description": "Setzt zwei Dreiecke so zusammen, dass ein Stern entsteht.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "formen",
+        "leicht"
+      ],
+      "repo_path": "29_star.py"
     },
     {
       "name": "miniworlds-ex-processing-30-face",
-      "title": "30 · Ace",
+      "title": "30 · Face",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „30 · Ace“",
-      "repo_path": "30_face.py",
+      "license": "MIT",
+      "description": "Zeichnet ein Gesicht aus Kreisen, Augen und Mund.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "formen",
+        "leicht"
+      ],
+      "repo_path": "30_face.py"
     },
     {
       "name": "miniworlds-ex-processing-31-blackandwhite",
-      "title": "31 · Lackandwhite",
+      "title": "31 · Blackandwhite",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „31 · Lackandwhite“",
-      "repo_path": "31_blackandwhite.py",
+      "license": "MIT",
+      "description": "Zeichnet aus vier Rechtecken ein schwarz-weißes Kachelmuster.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "farben",
+        "leicht"
+      ],
+      "repo_path": "31_blackandwhite.py"
     },
     {
       "name": "miniworlds-ex-processing-32-face2",
-      "title": "32 · Ace2",
+      "title": "32 · Face2",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „32 · Ace2“",
-      "repo_path": "32_face2.py",
+      "license": "MIT",
+      "description": "Baut ein Gesicht aus Kreisen, Bögen und Linien mit from_center().",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "funktionen",
+        "mittel"
+      ],
+      "repo_path": "32_face2.py"
     },
     {
       "name": "miniworlds-ex-processing-33-text",
-      "title": "33 · Ext",
+      "title": "33 · Text",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „33 · Ext“",
-      "repo_path": "33_text.py",
+      "license": "MIT",
+      "description": "Zeigt „Hello World“ mit einer festgelegten Schriftgröße, Umrandung und Drehung.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "text",
+        "leicht"
+      ],
+      "repo_path": "33_text.py"
     },
     {
       "name": "miniworlds-ex-processing-34-b-flappy2",
@@ -686,12 +887,15 @@
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „34b · Flappy2“",
-      "repo_path": "34_b_flappy2.py",
+      "license": "MIT",
+      "description": "Ergänzt das wandernde Hindernis um einen Kreis, der zunehmend schneller fällt.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "spiel",
+        "animation",
+        "mittel"
+      ],
+      "repo_path": "34_b_flappy2.py"
     },
     {
       "name": "miniworlds-ex-processing-34-c-flappy3",
@@ -700,138 +904,164 @@
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „34c · Flappy3“",
-      "repo_path": "34_c_flappy3.py",
+      "license": "MIT",
+      "description": "Lässt den Kreis bei Tastendruck aufsteigen und stoppt die Welt beim Aufprall auf das Hindernis.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "spiel",
+        "kollisionen",
+        "schwer"
+      ],
+      "repo_path": "34_c_flappy3.py"
     },
     {
       "name": "miniworlds-ex-processing-34-flappy1",
-      "title": "34 · Lappy1",
+      "title": "34 · Flappy1",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „34 · Lappy1“",
-      "repo_path": "34_flappy1.py",
+      "license": "MIT",
+      "description": "Lässt ein Hindernis von rechts nach links wandern (Flappy-Vorstufe).",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "spiel",
+        "animation",
+        "mittel"
+      ],
+      "repo_path": "34_flappy1.py"
     },
     {
       "name": "miniworlds-ex-processing-35-for-loop",
-      "title": "35 · Or loop",
+      "title": "35 · For loop",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „35 · Or loop“",
-      "repo_path": "35_for_loop.py",
+      "license": "MIT",
+      "description": "Wiederholt das Zeichnen von Formen mit einer for-Schleife.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "schleifen",
+        "leicht"
+      ],
+      "repo_path": "35_for_loop.py"
     },
     {
       "name": "miniworlds-ex-processing-35-for-loop2",
-      "title": "35 · Or loop2",
+      "title": "35 · For loop2",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „35 · Or loop2“",
-      "repo_path": "35_for_loop2.py",
+      "license": "MIT",
+      "description": "Zeichnet mit einer for-Schleife abwechselnd rote und weiße Rechtecke.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "schleifen",
+        "leicht"
+      ],
+      "repo_path": "35_for_loop2.py"
     },
     {
       "name": "miniworlds-ex-processing-36-graph",
-      "title": "36 · Raph",
+      "title": "36 · Graph",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „36 · Raph“",
-      "repo_path": "36_graph.py",
+      "license": "MIT",
+      "description": "Zeichnet den Graphen einer linearen Funktion punktweise mit range().",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "schleifen",
+        "grafik",
+        "mittel"
+      ],
+      "repo_path": "36_graph.py"
     },
     {
       "name": "miniworlds-ex-processing-37-for-loop-nested",
-      "title": "37 · Or loop nested",
+      "title": "37 · For loop nested",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „37 · Or loop nested“",
-      "repo_path": "37_for_loop_nested.py",
+      "license": "MIT",
+      "description": "Verschachtelte for-Schleifen zeichnen ein Raster aus Formen.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "schleifen",
+        "mittel"
+      ],
+      "repo_path": "37_for_loop_nested.py"
     },
     {
       "name": "miniworlds-ex-processing-38-while-loop",
-      "title": "38 · Hile loop",
+      "title": "38 · While loop",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „38 · Hile loop“",
-      "repo_path": "38_while_loop.py",
+      "license": "MIT",
+      "description": "Zeichnet Formen mit einer while-Schleife, bis eine Bedingung gilt.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "schleifen",
+        "mittel"
+      ],
+      "repo_path": "38_while_loop.py"
     },
     {
       "name": "miniworlds-ex-processing-39-random-rectangle",
-      "title": "39 · Andom rectangle",
+      "title": "39 · Random rectangle",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „39 · Andom rectangle“",
-      "repo_path": "39_random_rectangle.py",
+      "license": "MIT",
+      "description": "Zeichnet 200 zufällige Rechtecke mit unterschiedlicher Größe und Farbe.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "zufall",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "39_random_rectangle.py"
     },
     {
       "name": "miniworlds-ex-processing-40-is-left",
-      "title": "40 · S left",
+      "title": "40 · Is left",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „40 · S left“",
-      "repo_path": "40_is_left.py",
+      "license": "MIT",
+      "description": "Prüft die Position zufälliger Kreise und färbt Kreise in der linken Hälfte rot.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "funktionen",
+        "mittel"
+      ],
+      "repo_path": "40_is_left.py"
     },
     {
       "name": "miniworlds-ex-processing-41-flight-and-persecution",
-      "title": "41 · Light and persecution",
+      "title": "41 · Flight and persecution",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „41 · Light and persecution“",
-      "repo_path": "41_flight and persecution.py",
+      "license": "MIT",
+      "description": "Bewegt einen Kreis mit der Maus. Ein Kreis verfolgt ihn, ein anderer weicht ihm aus.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "maus",
+        "bewegung",
+        "spiel",
+        "mittel"
+      ],
+      "repo_path": "41_flight and persecution.py"
     },
     {
       "name": "miniworlds-ex-processing-43-rangle",
@@ -840,236 +1070,286 @@
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „43 · Zahlenfolgen mit range“",
-      "repo_path": "43_rangle.py",
+      "license": "MIT",
+      "description": "Gibt mit range() zwei Zahlenfolgen mit unterschiedlichen Schrittweiten aus.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "programmierung",
+        "schleifen",
+        "leicht"
+      ],
+      "repo_path": "43_rangle.py"
     },
     {
       "name": "miniworlds-ex-processing-44-rectangles",
-      "title": "44 · Ectangles",
+      "title": "44 · Rectangles",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „44 · Ectangles“",
-      "repo_path": "44_rectangles.py",
+      "license": "MIT",
+      "description": "Zeichnet ein Rechteckraster und berechnet aus der Position jedes Rechtecks seinen Grauwert.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "schleifen",
+        "leicht"
+      ],
+      "repo_path": "44_rectangles.py"
     },
     {
       "name": "miniworlds-ex-processing-45-rectangles2",
-      "title": "45 · Ectangles2",
+      "title": "45 · Rectangles2",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „45 · Ectangles2“",
-      "repo_path": "45_rectangles2.py",
+      "license": "MIT",
+      "description": "Setzt mit world.draw Füllfarbe und Rand für die Rechtecke eines Graustufenrasters.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "schleifen",
+        "leicht"
+      ],
+      "repo_path": "45_rectangles2.py"
     },
     {
       "name": "miniworlds-ex-processing-46-vector-driving",
-      "title": "46 · Ector driving",
+      "title": "46 · Vector driving",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „46 · Ector driving“",
-      "repo_path": "46_vector_driving.py",
+      "license": "MIT",
+      "description": "Steuert eine Figur mit Vektoren und Geschwindigkeit.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "vektoren",
+        "bewegung",
+        "mittel"
+      ],
+      "repo_path": "46_vector_driving.py"
     },
     {
       "name": "miniworlds-ex-processing-47-vector",
-      "title": "47 · Ector",
+      "title": "47 · Vector",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „47 · Ector“",
-      "repo_path": "47_vector.py",
+      "license": "MIT",
+      "description": "Zeichnet vom Mittelpunkt zur Maus eine Linie mit konstanter Länge.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "vektoren",
+        "mittel"
+      ],
+      "repo_path": "47_vector.py"
     },
     {
       "name": "miniworlds-ex-processing-48-vector-accelerate",
-      "title": "48 · Ector accelerate",
+      "title": "48 · Vector accelerate",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „48 · Ector accelerate“",
-      "repo_path": "48_vector_accelerate.py",
+      "license": "MIT",
+      "description": "Beschleunigt einen Kreis in Richtung der Maus mit begrenzter Höchstgeschwindigkeit.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "vektoren",
+        "maus",
+        "schwer"
+      ],
+      "repo_path": "48_vector_accelerate.py"
     },
     {
       "name": "miniworlds-ex-processing-49-string-handling",
-      "title": "49 · Tring handling",
+      "title": "49 · String handling",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „49 · Tring handling“",
-      "repo_path": "49_string_handling.py",
+      "license": "MIT",
+      "description": "Liest die Breite eines Textobjekts und zentriert es horizontal.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "programmierung",
+        "text",
+        "leicht"
+      ],
+      "repo_path": "49_string_handling.py"
     },
     {
       "name": "miniworlds-ex-processing-50-background-to-array",
-      "title": "50 · Ackground to array",
+      "title": "50 · Background to array",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „50 · Ackground to array“",
-      "repo_path": "50_background_to_array.py",
+      "license": "MIT",
+      "description": "Liest die Hintergrundpixel in ein Array und setzt in jeder zweiten Spalte den Rotkanal auf null.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "bilder",
+        "arrays",
+        "schwer"
+      ],
+      "repo_path": "50_background_to_array.py"
     },
     {
       "name": "miniworlds-ex-processing-51-background-to-array-2",
-      "title": "51 · Ackground to array 2",
+      "title": "51 · Background to array 2",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „51 · Ackground to array 2“",
-      "repo_path": "51_background_to_array_2.py",
+      "license": "MIT",
+      "description": "Berechnet aus den Pixelkoordinaten einen Farbverlauf für den roten und grünen Kanal.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "bilder",
+        "arrays",
+        "schwer"
+      ],
+      "repo_path": "51_background_to_array_2.py"
     },
     {
       "name": "miniworlds-ex-processing-52-sunflower1",
-      "title": "52 · Unflower1",
+      "title": "52 · Sunflower1",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „52 · Unflower1“",
-      "repo_path": "52_sunflower1.py",
+      "license": "MIT",
+      "description": "Durchläuft die Farbkanäle eines Sonnenblumenfotos und begrenzt skalierte Kanalwerte auf 255.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "bilder",
+        "arrays",
+        "schwer"
+      ],
+      "repo_path": "52_sunflower1.py"
     },
     {
       "name": "miniworlds-ex-processing-52-sunflower2-brightness",
-      "title": "52 · Unflower2 brightness",
+      "title": "52 · Sunflower2 brightness",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „52 · Unflower2 brightness“",
-      "repo_path": "52_sunflower2_brightness.py",
+      "license": "MIT",
+      "description": "Wandelt ein Sonnenblumenfoto mit dem Mittelwert der RGB-Kanäle in ein Graustufenbild um.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "bilder",
+        "farben",
+        "mittel"
+      ],
+      "repo_path": "52_sunflower2_brightness.py"
     },
     {
       "name": "miniworlds-ex-processing-53-edge-detection",
-      "title": "53 · Dge detection",
+      "title": "53 · Edge detection",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „53 · Dge detection“",
-      "repo_path": "53_edge_detection.py",
+      "license": "MIT",
+      "description": "Wendet einen Kantendetektor auf ein Bild an und zeigt die Kanten.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "bilder",
+        "algorithmen",
+        "schwer"
+      ],
+      "repo_path": "53_edge_detection.py"
     },
     {
       "name": "miniworlds-ex-processing-54-brightness",
-      "title": "54 · Rightness",
+      "title": "54 · Brightness",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „54 · Rightness“",
-      "repo_path": "54_brightness.py",
+      "license": "MIT",
+      "description": "Berechnet für jeden Pixel eines Fotos die Helligkeit aus den drei RGB-Kanälen.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "bilder",
+        "farben",
+        "mittel"
+      ],
+      "repo_path": "54_brightness.py"
     },
     {
       "name": "miniworlds-ex-processing-55-months1",
-      "title": "55 · Onths1",
+      "title": "55 · Months1",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „55 · Onths1“",
-      "repo_path": "55_months1.py",
+      "license": "MIT",
+      "description": "Speichert Monatswerte in einer Liste und berechnet ihren Durchschnitt.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "programmierung",
+        "listen",
+        "mittel"
+      ],
+      "repo_path": "55_months1.py"
     },
     {
       "name": "miniworlds-ex-processing-56-diagram",
-      "title": "56 · Iagram",
+      "title": "56 · Diagram",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „56 · Iagram“",
-      "repo_path": "56_diagram.py",
+      "license": "MIT",
+      "description": "Zeichnet ein Balkendiagramm aus einer Liste von Monatswerten.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "listen",
+        "mittel"
+      ],
+      "repo_path": "56_diagram.py"
     },
     {
       "name": "miniworlds-ex-processing-57-collecting-circles",
-      "title": "57 · Ollecting circles",
+      "title": "57 · Collecting circles",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „57 · Ollecting circles“",
-      "repo_path": "57_collecting_circles.py",
+      "license": "MIT",
+      "description": "Klicke wandernde Kreise an. Grüne geben einen Punkt, rote ziehen ihn ab.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "spiel",
+        "maus",
+        "mittel"
+      ],
+      "repo_path": "57_collecting_circles.py"
     },
     {
       "name": "miniworlds-ex-processing-58-balls-and-links",
-      "title": "58 · Alls and links",
+      "title": "58 · Balls and links",
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „58 · Alls and links“",
-      "repo_path": "58_balls_and_links.py",
+      "license": "MIT",
+      "description": "Verbindet zwei Kreise mit einer Linie, deren Endpunkte in jedem Frame aktualisiert werden.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "klassen",
+        "mittel"
+      ],
+      "repo_path": "58_balls_and_links.py"
     },
     {
       "name": "miniworlds-ex-processing-rectangles",
@@ -1078,12 +1358,14 @@
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
       "commit": "bb4aed2e76609a93ed6edeaecdae5342ad12cefd",
-      "license": "siehe LICENSE.md im Repo",
-      "description": "Processing-Beispiel „Rectangles“",
-      "repo_path": "rectangles.py",
+      "license": "MIT",
+      "description": "Zeichnet ein Rechteckraster ohne Umrandungen und berechnet ganzzahlige Grauwerte.",
       "tags": [
-        "objects_first"
-      ]
+        "objects_first",
+        "grafik",
+        "leicht"
+      ],
+      "repo_path": "rectangles.py"
     }
   ]
 }
