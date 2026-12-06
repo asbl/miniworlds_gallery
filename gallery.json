@@ -1,7 +1,7 @@
 {
   "generated_by": "scripts/split_examples.py",
   "source": "https://github.com/asbl/miniworlds_examples",
-  "source_commit": "5252b31a4645aa14da30d1680448485322fdfbd9",
+  "source_commit": "d61525cbd063da5ad8ed5c71a67b71330c1ee100",
   "examples": [
     {
       "name": "miniworlds-ex-classes-first-angry",
@@ -9,7 +9,7 @@
       "category": "classes_first",
       "path": "examples/classes_first/angry",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-angry.git",
-      "commit": "575ac4a017cd4586f5af70af0f1d4e0e0ff5620a",
+      "commit": "7678dbea64807dd1b4adbbb4f649bdf423fe6f94",
       "license": "CC-BY-NC-4.0",
       "description": "Ziele mit einer Schleuder auf Kisten. Eigene Klassen verbinden Flugbahn, Kollisionen und Physikobjekte.",
       "tags": [
@@ -25,7 +25,7 @@
       "category": "classes_first",
       "path": "examples/classes_first/asteroids",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-asteroids.git",
-      "commit": "1fc16e3ae794a9a49aad12159bdb5634cc75a861",
+      "commit": "3b84b2a5e714db74448c57a094835b9340015893",
       "license": "MIT",
       "description": "Steuere ein Raumschiff, weiche Asteroiden aus und zerlege sie mit Laserschüssen. Schiff, Asteroiden und Laser haben eigene Klassen.",
       "tags": [
@@ -41,7 +41,7 @@
       "category": "classes_first",
       "path": "examples/classes_first/crazy_machines",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-crazy-machines.git",
-      "commit": "32a4fe27c3bbd7b07c4d18a80904eb232fb5cda3",
+      "commit": "fdbc7954e9b8e693616ffeb8a6ace94e9837936e",
       "license": "MIT",
       "description": "Baue Reaktionsketten aus Kugeln, Rädern und Gelenken. Objektfabriken und ein Levelmanager organisieren die Physikrätsel.",
       "tags": [
@@ -57,7 +57,7 @@
       "category": "classes_first",
       "path": "examples/classes_first/flappy",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-flappy.git",
-      "commit": "2be541eda4fe6221e175d5d8d8fd85103ab25b56",
+      "commit": "fe72a49f0f67ad1a507df3e7dcad1634462f4053",
       "license": "CC-BY-NC-4.0",
       "description": "Halte einen Vogel durch Tastendruck in der Luft und weiche Röhren aus. Vogel und Röhren sind eigene Klassen.",
       "tags": [
@@ -73,7 +73,7 @@
       "category": "classes_first",
       "path": "examples/classes_first/hex_catan",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-hex-catan.git",
-      "commit": "dbc1b77c5f54dc72f8546f706d73c7a50e9e20a8",
+      "commit": "d0bf8b0db6c4c01ded16f3cfb3686ba7481fedc9",
       "license": "MIT",
       "description": "Mini-Catan auf einer HexWorld: Siedlungen an Ecken bauen, Straßen an Kanten legen und Erträge würfeln. Hex-Tiles, Ecken und Kanten sind eigene Abfragen.",
       "tags": [
@@ -90,7 +90,7 @@
       "category": "classes_first",
       "path": "examples/classes_first/jumpandrun",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-jumpandrun.git",
-      "commit": "6a6a175c98d8dc8927ce21eff4d3c30cedbde9b6",
+      "commit": "7318441409298b1d813fb94a8483124480b08a07",
       "license": "MIT",
       "description": "Laufe und springe durch ein seitlich scrollendes Level. Die Spielerklasse bündelt Eingabe und Bewegung.",
       "tags": [
@@ -106,7 +106,7 @@
       "category": "classes_first",
       "path": "examples/classes_first/maze",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-maze.git",
-      "commit": "adfed579441143e0c182807af9003d38cc9c4ce4",
+      "commit": "23c0ed196c643912c2b3887de8a4967fd12f08a9",
       "license": "MIT",
       "description": "Sammle Schlüssel, öffne Türen und weiche Gegnern aus. Das Labyrinth verwendet eine kachelbasierte Welt.",
       "tags": [
@@ -122,7 +122,7 @@
       "category": "classes_first",
       "path": "examples/classes_first/pong",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-pong.git",
-      "commit": "6395c38dc8fd1fdfe6ac0419a50f590f9db2873f",
+      "commit": "9232434e567ac4a8e8cb286cc5e2cc5d96ebbcca",
       "license": "MIT",
       "description": "Halte einen Ball mit Schlägern im Feld. Ball, Schläger und Spielfeldränder sind eigene Klassen.",
       "tags": [
@@ -138,7 +138,7 @@
       "category": "classes_first",
       "path": "examples/classes_first/red_baron",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-red-baron.git",
-      "commit": "c679e42ba245124063b73e93a2b9a306466e6589",
+      "commit": "113dc34a41ea9d80200108c805feb04e2a7b6ae0",
       "license": "MIT",
       "description": "Steuere ein Flugzeug und schieße auf Gegner. Flugzeuge und Projektile kapseln ihr Verhalten in eigenen Klassen.",
       "tags": [
@@ -154,7 +154,7 @@
       "category": "classes_first",
       "path": "examples/classes_first/rpg",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-rpg.git",
-      "commit": "fdb142dd270dd1198440cd51f8fd69cd11ab7444",
+      "commit": "08ed321eb0675ceb475631fe8a8e2727585e7891",
       "license": "MIT",
       "description": "Erkunde eine Kachelwelt mit Türen, Fackeln und Feuerstellen. Eigene Actor-Klassen modellieren die Interaktionen.",
       "tags": [
@@ -170,7 +170,7 @@
       "category": "classes_first",
       "path": "examples/classes_first/survivors",
       "repo_url": "https://github.com/asbl/miniworlds-ex-classes-first-survivors.git",
-      "commit": "895058bb46a90ecc2d4f815f7b810a2d0265cc68",
+      "commit": "6d34ea6a5e7743277f1882e81fe446b1b27e66d0",
       "license": "MIT",
       "description": "Survivors-artiges Arena-Spiel: Der Spieler weicht Gegnerwellen mit WASD aus, das Auto-Feuer zielt mit find_nearest auf das nächste Ziel. Kollisionsgruppen und ActorPool für Projektile.",
       "tags": [
@@ -187,7 +187,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/aircrafts",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-aircrafts.git",
-      "commit": "e02fbac02103e8650995f8b8f2dcea594ecd5c31",
+      "commit": "93aaab9b555f85a199a95c810353f837c15a3f58",
       "license": "MIT",
       "description": "Steuere ein Flugzeug, weiche Gegnern aus und feuere mit der Tastatur. Registrierte Ereignisse steuern Schüsse und Treffer.",
       "tags": [
@@ -203,7 +203,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/asteroids",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-asteroids.git",
-      "commit": "194445367f0d3bf2e86c6296cd5f79df69749c5b",
+      "commit": "94ffccff692d5776ba7e17fe3d887b6f47bd0c9f",
       "license": "MIT",
       "description": "Drehe und beschleunige ein Raumschiff mit der Tastatur. Zerstöre Asteroiden mit Laserschüssen.",
       "tags": [
@@ -219,7 +219,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/crazy_machines",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-crazy-machines.git",
-      "commit": "1f9bd40d8786807248e023f69bdb27aaeb8e499d",
+      "commit": "3c3a42b6f80bcba2501f2166c1475e7ed71ce2c1",
       "license": "MIT",
       "description": "Zeichne mit der Maus bis zu drei Linien und leite damit eine Kugel zum Ziel.",
       "tags": [
@@ -235,7 +235,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/dialogs",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-dialogs.git",
-      "commit": "10f3150a8115c4e8dc82874779eb2794a16e06dd",
+      "commit": "967de000f518a32f140520881551308f3d1c4d2b",
       "license": "MIT",
       "description": "Öffne Ja-Nein-Dialoge, Auswahllisten und Texteingaben. Die Antworten steuern den Ablauf.",
       "tags": [
@@ -250,7 +250,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/drawing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-drawing.git",
-      "commit": "73b48c8c19be83c973129ee56b4f7fd85d795ae2",
+      "commit": "c1aee3e1baec8beadfd4ffee1a48debbbc11721e",
       "license": "MIT",
       "description": "Zeichne mit gedrückter Maustaste und wechsle die Farbe über die Palette.",
       "tags": [
@@ -265,7 +265,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/flappy",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-flappy.git",
-      "commit": "00b377a41fdc555d5b379766004977d6def14cbe",
+      "commit": "bdfade44bfb6bc20efc0fc664c17ac6cd849e6ec",
       "license": "CC-BY-NC-4.0",
       "description": "Steuere einen Vogel durch Röhren. Ereignisse regeln Auftrieb, Kollisionen und Spielende.",
       "tags": [
@@ -281,7 +281,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/geometry_soccer",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-geometry-soccer.git",
-      "commit": "ddef520f04bc9a04721b8c53cb0c9a20cdb437d7",
+      "commit": "398607482ace11c24b03d76006555de2ea9c247f",
       "license": "MIT",
       "description": "Drehe und bewege eine Spielfigur mit W, A und D und stoße den Ball in einer Physikwelt an.",
       "tags": [
@@ -297,7 +297,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/racing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-racing.git",
-      "commit": "3f31e039cb8430a54d0fb32b79be55dafac0c1d9",
+      "commit": "4a1f56e00d28061c20b95ec51dacf65e0005fca8",
       "license": "MIT",
       "description": "Fahre mit einem Geschwindigkeitsvektor über einen Kachelkurs und passiere die Kontrollpunkte.",
       "tags": [
@@ -313,7 +313,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/rpg",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-rpg.git",
-      "commit": "58b93ef3b219c987320ecb87454653117d680450",
+      "commit": "8dcf0530653a81f3209d2a2321edccdec369d9e9",
       "license": "MIT",
       "description": "Sammle Fackeln, öffne Türen und entzünde ein Feuer. Nachrichten und Dialoge verbinden die Aktionen.",
       "tags": [
@@ -329,7 +329,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/solar",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-solar.git",
-      "commit": "109cd30a1aa5a705364e6b2705125f095ba471a1",
+      "commit": "b43cf9ae4987a0cc3ff174b9abd3d896b2d31f5e",
       "license": "MIT",
       "description": "Lass viele Kreise um eine Sonne laufen. Ein senkrechter Vektor bestimmt in jedem Frame die Laufrichtung.",
       "tags": [
@@ -344,7 +344,7 @@
       "category": "objects_first",
       "path": "examples/objects_first/top_down_geometry_shooter",
       "repo_url": "https://github.com/asbl/miniworlds-ex-objects-first-top-down-geometry-shooter.git",
-      "commit": "3194d264a63afadd2d7e7a3b7ad8e477b9d5a603",
+      "commit": "7d6d204730d91882f5ca336e8ff445c5e08d386b",
       "license": "MIT",
       "description": "Steuere ein Dreieck mit WASD und feuere mit der Leertaste auf heranrückende Kreise.",
       "tags": [
@@ -360,7 +360,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Erstellt eine leere World und startet das Programm mit world.run().",
       "tags": [
@@ -376,7 +376,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Setzt mit Point einen Punkt an die Koordinaten (10, 10).",
       "tags": [
@@ -392,7 +392,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet mit Line eine Strecke zwischen zwei Koordinaten.",
       "tags": [
@@ -408,7 +408,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet mit Circle einen Kreis in der Weltmitte.",
       "tags": [
@@ -424,7 +424,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet mit Rectangle ein Rechteck aus Position, Breite und Höhe.",
       "tags": [
@@ -440,7 +440,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet mit Ellipse eine Form, deren Breite und Höhe sich unterscheiden.",
       "tags": [
@@ -456,7 +456,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Platziert eine Ellipse mit Ellipse.from_center() über ihren Mittelpunkt.",
       "tags": [
@@ -473,7 +473,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet mit Arc.from_center() einen Kreisbogen zwischen zwei Winkeln.",
       "tags": [
@@ -489,7 +489,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet mit Triangle ein Dreieck aus drei Eckpunkten und färbt es gelb.",
       "tags": [
@@ -505,7 +505,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Übergibt Polygon eine Liste mit den Koordinaten der Eckpunkte.",
       "tags": [
@@ -521,7 +521,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Färbt drei Rechtecke mit RGB-Werten rot, grün und blau.",
       "tags": [
@@ -538,7 +538,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet Umrandungen und verändert Farbe und Dicke des Randes.",
       "tags": [
@@ -555,7 +555,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Setzt die Weltgröße und zeichnet ein gelb umrandetes Rechteck auf weißem Hintergrund.",
       "tags": [
@@ -571,7 +571,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet eine rote Hauswand mit gelber Umrandung.",
       "tags": [
@@ -588,7 +588,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Kombiniert ein Rechteck und ein Dreieck zu einem Haus mit Dach.",
       "tags": [
@@ -605,7 +605,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Gibt beim Start und in der Schleife Meldungen aus, um on_setup() und act() zu zeigen.",
       "tags": [
@@ -621,7 +621,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Setzt Bildrate und Ausführungstakt und gibt den aktuellen Frame aus.",
       "tags": [
@@ -637,7 +637,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeigt mit print(), welche Anweisungen zu den eingerückten Funktionsblöcken gehören.",
       "tags": [
@@ -654,7 +654,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Lässt einen halbtransparenten Kreis dem Mauszeiger folgen.",
       "tags": [
@@ -670,7 +670,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Verbindet die Mausposition mit dem vorherigen Punkt und zeichnet eine Linie.",
       "tags": [
@@ -687,7 +687,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet beim Drücken von A oder B eine rote oder grüne Ellipse.",
       "tags": [
@@ -704,7 +704,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet Ellipsen am Mauszeiger und setzt per Links- oder Rechtsklick die Farbe der Welt.",
       "tags": [
@@ -721,7 +721,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet beim Drücken von A eine Ellipse in einer zufälligen RGB-Farbe.",
       "tags": [
@@ -737,7 +737,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Gibt mit type() die Typen eines Strings, eines Line-Objekts und einer Ganzzahl aus.",
       "tags": [
@@ -753,7 +753,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Ändert mit A und D die x-Koordinate eines Kreises.",
       "tags": [
@@ -769,7 +769,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Liest beim Drücken von A eine außerhalb der Funktion definierte Variable.",
       "tags": [
@@ -785,7 +785,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Erhöht beim Drücken von A mit global den Wert einer außerhalb der Funktion definierten Variable.",
       "tags": [
@@ -801,7 +801,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Erhöht in jedem Frame die x-Koordinate eines Kreises um eins.",
       "tags": [
@@ -818,7 +818,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Setzt einen Kreis am rechten Rand mit dem Modulo-Operator wieder nach links.",
       "tags": [
@@ -835,7 +835,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Setzt zwei Dreiecke so zusammen, dass ein Stern entsteht.",
       "tags": [
@@ -852,7 +852,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet ein Gesicht aus Kreisen, Augen und Mund.",
       "tags": [
@@ -869,7 +869,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet aus vier Rechtecken ein schwarz-weißes Kachelmuster.",
       "tags": [
@@ -886,7 +886,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Baut ein Gesicht aus Kreisen, Bögen und Linien mit from_center().",
       "tags": [
@@ -903,7 +903,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeigt „Hello World“ mit einer festgelegten Schriftgröße, Umrandung und Drehung.",
       "tags": [
@@ -920,7 +920,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Ergänzt das wandernde Hindernis um einen Kreis, der zunehmend schneller fällt.",
       "tags": [
@@ -937,7 +937,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Lässt den Kreis bei Tastendruck aufsteigen und stoppt die Welt beim Aufprall auf das Hindernis.",
       "tags": [
@@ -954,7 +954,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Lässt ein Hindernis von rechts nach links wandern (Flappy-Vorstufe).",
       "tags": [
@@ -971,7 +971,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Wiederholt das Zeichnen von Formen mit einer for-Schleife.",
       "tags": [
@@ -987,7 +987,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet mit einer for-Schleife abwechselnd rote und weiße Rechtecke.",
       "tags": [
@@ -1003,7 +1003,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet den Graphen einer linearen Funktion punktweise mit range().",
       "tags": [
@@ -1020,7 +1020,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Verschachtelte for-Schleifen zeichnen ein Raster aus Formen.",
       "tags": [
@@ -1036,7 +1036,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet Formen mit einer while-Schleife, bis eine Bedingung gilt.",
       "tags": [
@@ -1052,7 +1052,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet 200 zufällige Rechtecke mit unterschiedlicher Größe und Farbe.",
       "tags": [
@@ -1069,7 +1069,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Prüft die Position zufälliger Kreise und färbt Kreise in der linken Hälfte rot.",
       "tags": [
@@ -1085,7 +1085,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Bewegt einen Kreis mit der Maus. Ein Kreis verfolgt ihn, ein anderer weicht ihm aus.",
       "tags": [
@@ -1103,7 +1103,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Gibt mit range() zwei Zahlenfolgen mit unterschiedlichen Schrittweiten aus.",
       "tags": [
@@ -1120,7 +1120,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet ein Rechteckraster und berechnet aus der Position jedes Rechtecks seinen Grauwert.",
       "tags": [
@@ -1137,7 +1137,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Setzt mit world.draw Füllfarbe und Rand für die Rechtecke eines Graustufenrasters.",
       "tags": [
@@ -1154,7 +1154,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Steuert eine Figur mit Vektoren und Geschwindigkeit.",
       "tags": [
@@ -1171,7 +1171,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet vom Mittelpunkt zur Maus eine Linie mit konstanter Länge.",
       "tags": [
@@ -1187,7 +1187,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Beschleunigt einen Kreis in Richtung der Maus mit begrenzter Höchstgeschwindigkeit.",
       "tags": [
@@ -1204,7 +1204,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Liest die Breite eines Textobjekts und zentriert es horizontal.",
       "tags": [
@@ -1221,7 +1221,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Liest die Hintergrundpixel in ein Array und setzt in jeder zweiten Spalte den Rotkanal auf null.",
       "tags": [
@@ -1238,7 +1238,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Berechnet aus den Pixelkoordinaten einen Farbverlauf für den roten und grünen Kanal.",
       "tags": [
@@ -1255,7 +1255,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Durchläuft die Farbkanäle eines Sonnenblumenfotos und begrenzt skalierte Kanalwerte auf 255.",
       "tags": [
@@ -1272,7 +1272,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Wandelt ein Sonnenblumenfoto mit dem Mittelwert der RGB-Kanäle in ein Graustufenbild um.",
       "tags": [
@@ -1289,7 +1289,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Wendet einen Kantendetektor auf ein Bild an und zeigt die Kanten.",
       "tags": [
@@ -1306,7 +1306,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Berechnet für jeden Pixel eines Fotos die Helligkeit aus den drei RGB-Kanälen.",
       "tags": [
@@ -1323,7 +1323,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Speichert Monatswerte in einer Liste und berechnet ihren Durchschnitt.",
       "tags": [
@@ -1340,7 +1340,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet ein Balkendiagramm aus einer Liste von Monatswerten.",
       "tags": [
@@ -1357,7 +1357,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Klicke wandernde Kreise an. Grüne geben einen Punkt, rote ziehen ihn ab.",
       "tags": [
@@ -1374,7 +1374,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Verbindet zwei Kreise mit einer Linie, deren Endpunkte in jedem Frame aktualisiert werden.",
       "tags": [
@@ -1391,7 +1391,7 @@
       "category": "processing",
       "path": "examples/processing/processing",
       "repo_url": "https://github.com/asbl/miniworlds-ex-processing.git",
-      "commit": "4aaef13efc8965f0f6ffbbe4d03da3f0c2fec5e0",
+      "commit": "9ec499c1914ad91e9f59d7fe0a2f50f7934d4fa9",
       "license": "MIT",
       "description": "Zeichnet ein Rechteckraster ohne Umrandungen und berechnet ganzzahlige Grauwerte.",
       "tags": [
