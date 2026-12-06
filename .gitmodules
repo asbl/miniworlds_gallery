@@ -10,6 +10,9 @@
 [submodule "examples/classes_first/flappy"]
 	path = examples/classes_first/flappy
 	url = https://github.com/asbl/miniworlds-ex-classes-first-flappy.git
+[submodule "examples/classes_first/hex_catan"]
+	path = examples/classes_first/hex_catan
+	url = https://github.com/asbl/miniworlds-ex-classes-first-hex-catan.git
 [submodule "examples/classes_first/jumpandrun"]
 	path = examples/classes_first/jumpandrun
 	url = https://github.com/asbl/miniworlds-ex-classes-first-jumpandrun.git
@@ -25,6 +28,9 @@
 [submodule "examples/classes_first/rpg"]
 	path = examples/classes_first/rpg
 	url = https://github.com/asbl/miniworlds-ex-classes-first-rpg.git
+[submodule "examples/classes_first/survivors"]
+	path = examples/classes_first/survivors
+	url = https://github.com/asbl/miniworlds-ex-classes-first-survivors.git
 [submodule "examples/objects_first/aircrafts"]
 	path = examples/objects_first/aircrafts
 	url = https://github.com/asbl/miniworlds-ex-objects-first-aircrafts.git
