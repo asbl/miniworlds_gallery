@@ -1,0 +1,38 @@
+name: Katalog prüfen
+
+# Prüft gallery.json und die Submodul-Pins. Der Publish-Lauf in
+# miniworlds_examples schreibt direkt auf main; dieser Job ist die Bremse, wenn
+# dabei gitlinks ohne .gitmodules-Eintrag entstehen.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      # Ohne Submodule: prüft Aufbau, Budget und ob jeder Gitlink in
+      # .gitmodules steht. Ein fehlender Eintrag bricht den rekursiven Klon ab.
+      - name: Katalog und Submodul-Pins prüfen
+        run: python3 scripts/validate_catalog.py --no-fs
+
+      - name: Submodule auschecken
+        run: git submodule update --init --recursive --depth 1
+
+      - name: jsonschema installieren
+        run: python3 -m pip install --disable-pip-version-check jsonschema
+
+      - name: Gegen Schema und ausgecheckte Beispiele prüfen
+        run: python3 scripts/validate_catalog.py --schema

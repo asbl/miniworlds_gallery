@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/asbl/miniworlds_gallery/schema/gallery.schema.json",
+  "title": "miniworlds gallery catalog",
+  "description": "Vertrag für gallery.json zwischen miniworlds_examples (Erzeuger, scripts/split_examples.py) und der Galerie (Consumer). Die Längenbegrenzungen und Muster entsprechen den Grenzen, die der Consumer beim Einlesen anwendet (miniworlds-editor-backend, app/gallery_import.py). Neue Katalogfelder müssen hier und im Validator ergänzt werden.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["generated_by", "source", "source_commit", "examples"],
+  "properties": {
+    "generated_by": {
+      "description": "Erzeugendes Skript im Quellrepository.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "source": {
+      "description": "Quellrepository, aus dem der Katalog erzeugt wurde.",
+      "type": "string",
+      "pattern": "^https://github\\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+    },
+    "source_commit": {
+      "description": "Commit im Quellrepository, gegen den erzeugt wurde.",
+      "$ref": "#/$defs/sha"
+    },
+    "examples": {
+      "description": "Katalogeinträge. Die Obergrenze entspricht dem Limit des Consumers; bei mehr Einträgen wird der gesamte Katalog nicht mehr geladen.",
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 500,
+      "items": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "$defs": {
+    "sha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "title",
+        "category",
+        "path",
+        "repo_url",
+        "commit",
+        "license",
+        "description",
+        "tags"
+      ],
+      "properties": {
+        "name": {
+          "description": "Eindeutiger Name; die Galerie leitet daraus den Slug ab.",
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "minLength": 3,
+          "maxLength": 120
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "category": {
+          "description": "Unterverzeichnis unter examples/ und Filterkategorie der Galerie.",
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$",
+          "maxLength": 64
+        },
+        "path": {
+          "description": "Pfad des Submoduls im Gallery-Repository. Bei geteilten Repositories zeigen mehrere Einträge auf denselben Pfad.",
+          "type": "string",
+          "pattern": "^examples/[a-z0-9_]+/[a-z0-9_]+$",
+          "maxLength": 255
+        },
+        "repo_url": {
+          "type": "string",
+          "pattern": "^https://github\\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+\\.git$"
+        },
+        "commit": {
+          "description": "Gepinnter Commit; muss dem Gitlink des Submoduls unter path entsprechen.",
+          "$ref": "#/$defs/sha"
+        },
+        "license": {
+          "description": "SPDX-Kennung des Beispiels (Code plus Drittmedien).",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "tags": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$",
+            "minLength": 2,
+            "maxLength": 32
+          }
+        },
+        "repo_path": {
+          "description": "Pfad innerhalb des Submoduls, wenn ein Repository mehrere Beispiele enthält (Skizzen-Sammlung). Datei- oder Verzeichnispfad relativ zu path: ohne führenden Schrägstrich, ohne Rückverweise und ohne Segmente, die der Consumer ablehnt (scripts/validate_catalog.py prüft zusätzlich .git-Segmente).",
+          "type": "string",
+          "pattern": "^(?!/)(?!.*\\.\\.)(?!.*//)(?!.*[\\\\:]).+$",
+          "maxLength": 255
+        }
+      }
+    }
+  }
+}
