@@ -74,6 +74,10 @@ REQUIRED_ENTRY_KEYS = (
 )
 OPTIONAL_ENTRY_KEYS = ("repo_path", "learning")
 REQUIRED_TOP_KEYS = ("generated_by", "source", "source_commit", "examples")
+OPTIONAL_TOP_KEYS = ("compare",)
+MAX_COMPARE_BYTES = 65536
+IDENT_PATTERN = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
+DOTTED_PATTERN = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*(\.[A-Za-z_][A-Za-z0-9_]*)*$")
 
 DIFFICULTY_TAGS = {"leicht", "mittel", "schwer"}
 KNOWN_LICENSES = {"MIT", "CC-BY-NC-4.0", "CC-BY-SA-4.0", "CC0-1.0", "Apache-2.0", "GPL-3.0-or-later"}
@@ -166,7 +170,7 @@ def check_structure(report: Report, doc: dict) -> list[dict]:
         if key not in doc:
             report.error(f"Katalog: Pflichtfeld {key} fehlt")
     for key in doc:
-        if key not in REQUIRED_TOP_KEYS:
+        if key not in REQUIRED_TOP_KEYS + OPTIONAL_TOP_KEYS:
             report.error(f"Katalog: unbekanntes Feld {key}; der Vertrag in schema/gallery.schema.json legt die Felder fest")
     check_string(report, doc.get("source_commit", ""), "commit", "Katalog/source_commit")
     check_string(report, doc.get("generated_by", ""), "title", "Katalog/generated_by")
@@ -261,6 +265,96 @@ def check_learning(report: Report, examples: list[dict]) -> None:
     for trail, steps in trails.items():
         if sorted(steps) != list(range(1, len(steps) + 1)):
             report.error(f"{trail}: Schritte müssen bei 1 beginnen, eindeutig und lückenlos sein")
+
+
+def check_compare(report: Report, doc: dict, entries: list[dict]) -> None:
+    compare = doc.get("compare")
+    if compare is None:
+        return
+    where = "compare"
+    if not isinstance(compare, list) or not compare:
+        report.error(f"{where}: muss eine nicht-leere Liste sein")
+        return
+    if len(json.dumps(compare, ensure_ascii=False).encode("utf-8")) > MAX_COMPARE_BYTES:
+        report.error(f"{where}: größer als {MAX_COMPARE_BYTES} Bytes")
+    names = {entry.get("name"): entry for entry in entries}
+    pair_ids: set[str] = set()
+    for pair in compare:
+        if not isinstance(pair, dict):
+            report.error(f"{where}: Paar ist kein Objekt")
+            continue
+        pid = pair.get("id")
+        if not isinstance(pid, str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,60}", pid or ""):
+            report.error(f"{where}: ungültige Paar-ID {pid!r}")
+        elif pid in pair_ids:
+            report.error(f"{where}: doppelte Paar-ID {pid}")
+        else:
+            pair_ids.add(pid)
+        entries_pair = pair.get("entries")
+        if not (
+            isinstance(entries_pair, list)
+            and len(entries_pair) == 2
+            and len(set(entries_pair)) == 2
+            and all(isinstance(name, str) and name in names for name in entries_pair)
+        ):
+            report.error(f"{where}/{pid}: genau zwei verschiedene vorhandene Katalognamen erforderlich")
+            entries_pair = None
+        elif entries_pair is not None:
+            categories = {names[name].get("category") for name in entries_pair}
+            if categories != {"objects_first", "classes_first"}:
+                report.error(f"{where}/{pid}: genau ein objects_first- und ein classes_first-Eintrag erforderlich")
+        questions = pair.get("questions")
+        if not isinstance(questions, list) or not questions:
+            report.error(f"{where}/{pid}: questions fehlt oder ist leer")
+            continue
+        question_ids: set[str] = set()
+        for question in questions:
+            if not isinstance(question, dict):
+                report.error(f"{where}/{pid}: Frage ist kein Objekt")
+                continue
+            qid = question.get("id")
+            if not isinstance(qid, str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,80}", qid or ""):
+                report.error(f"{where}/{pid}: ungültige Frage-ID {qid!r}")
+            elif qid in question_ids:
+                report.error(f"{where}/{pid}: doppelte Frage-ID {qid}")
+            else:
+                question_ids.add(qid)
+            for field, limit in (("prompt", 240), ("task", 400), ("explanation", 1200)):
+                text = question.get(field)
+                if not isinstance(text, str) or not text.strip() or len(text) > limit:
+                    report.error(f"{where}/{pid}/{qid}: {field} fehlt oder ist länger als {limit} Zeichen")
+            sides = question.get("sides")
+            if entries_pair is not None and (not isinstance(sides, dict) or set(sides) != set(entries_pair)):
+                report.error(f"{where}/{pid}/{qid}: sides müssen genau beide Paar-Einträge abdecken")
+                continue
+            if not isinstance(sides, dict):
+                continue
+            for name, anchor in sides.items():
+                awhere = f"{where}/{pid}/{qid}/{name}"
+                if not isinstance(anchor, dict) or set(anchor) - {"file", "symbol", "decorator", "class"}:
+                    report.error(f"{awhere}: Anker-Felder außerhalb von file/symbol/decorator/class")
+                    continue
+                file = anchor.get("file")
+                parts = file.split("/") if isinstance(file, str) else []
+                if (
+                    not isinstance(file, str)
+                    or not file.endswith(".py")
+                    or file.startswith("/")
+                    or "\\" in file
+                    or ".." in parts
+                    or ".git" in parts
+                    or len(file) > 200
+                ):
+                    report.error(f"{awhere}: ungültiger Dateipfad {file!r}")
+                symbol = anchor.get("symbol")
+                if not isinstance(symbol, str) or not IDENT_PATTERN.match(symbol):
+                    report.error(f"{awhere}: ungültiges Symbol {symbol!r}")
+                klass = anchor.get("class")
+                if klass is not None and (not isinstance(klass, str) or not IDENT_PATTERN.match(klass)):
+                    report.error(f"{awhere}: ungültiger Klassenname {klass!r}")
+                decorator = anchor.get("decorator")
+                if decorator is not None and (not isinstance(decorator, str) or not DOTTED_PATTERN.match(decorator)):
+                    report.error(f"{awhere}: ungültiger Decorator {decorator!r}")
 
 
 def check_unique(report: Report, examples: list[dict]) -> None:
@@ -409,6 +503,7 @@ def main() -> int:
     entries = [entry for entry in entries if entry]
     check_unique(report, entries)
     check_learning(report, entries)
+    check_compare(report, doc, entries)
     if args.schema:
         check_schema(report, doc, schema_path)
 

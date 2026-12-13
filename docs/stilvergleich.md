@@ -1,6 +1,6 @@
 # Punkt 7 · Objects First und Classes First vergleichen
 
-**Status:** Planung, kein Teil des aktuellen Rollouts. Voraussetzung: Katalog, Live-Abgleich und beide Varianten des Pilotprojekts sind veröffentlicht und im Player lauffähig.
+**Status:** Arbeitspaket 2 (Zuordnung im Quellrepository + Katalogformat) umgesetzt: `scripts/compare.json` in `miniworlds_examples` (Paar `flappy`, drei Fragen), AST-Auflösung der Anker im Generator, optionales `compare`-Feld in `schema/gallery.schema.json` und `scripts/validate_catalog.py`. Offen: Arbeitspakete 1 (UI/Didaktik), 3 (Backend), 4 (Galerie/Editor), 5 (Abnahme). Voraussetzung erfüllt: Katalog, Live-Abgleich und beide Flappy-Varianten sind veröffentlicht und im Player lauffähig.
 
 ## Ziel und Abgrenzung
 

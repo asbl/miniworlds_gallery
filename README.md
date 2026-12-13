@@ -21,6 +21,16 @@ Geprüft werden Pflichtfelder und Muster, die Eindeutigkeit von Namen und Slugs,
 
 Der Workflow [`.github/workflows/validate.yml`](.github/workflows/validate.yml) führt diese Prüfungen bei jedem Push auf `main` und bei Pull Requests aus. Der Publisher in `miniworlds_examples` erzeugt die Gitlinks, `.gitmodules` und den Katalog gemeinsam.
 
+## Programmierstile vergleichen
+
+Das optionale Top-Level-Feld `compare` beschreibt Paare aus einem Objects-First-
+und einem Classes-First-Eintrag mit Leitfragen, Aufgaben und Erklärungen. Pro Seite
+wird nur ein Code-Anker (`file`, `symbol`, optional `decorator`/`class`) gespeichert,
+nie Quelltext; Schema und Validator prüfen eindeutige IDs, vorhandene Slugs, die
+Kategorien, gültige Pfade und ein Größenbudget. Der Erzeuger ist
+`scripts/split_examples.py` in `miniworlds_examples` (`scripts/compare.json`), das
+die Anker per AST auflöst. Siehe [docs/stilvergleich.md](docs/stilvergleich.md).
+
 ## Lernmaterial veröffentlichen
 
 1. Zuerst dieses Schema und den Validator ausrollen. Das optionale Feld `learning` enthält Art, Bedienung und drei Aufgaben (leicht, mittel, schwer). `trail` und `step` sind nur zusammen gültig. Schritte beginnen bei 1 und dürfen weder fehlen noch doppelt vorkommen.
