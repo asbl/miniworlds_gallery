@@ -72,7 +72,7 @@ REQUIRED_ENTRY_KEYS = (
     "description",
     "tags",
 )
-OPTIONAL_ENTRY_KEYS = ("repo_path",)
+OPTIONAL_ENTRY_KEYS = ("repo_path", "learning")
 REQUIRED_TOP_KEYS = ("generated_by", "source", "source_commit", "examples")
 
 DIFFICULTY_TAGS = {"leicht", "mittel", "schwer"}
@@ -208,7 +208,7 @@ def check_entry(report: Report, entry: object, index: int) -> dict:
         if key not in REQUIRED_ENTRY_KEYS + OPTIONAL_ENTRY_KEYS:
             report.error(f"{where}: unbekanntes Feld {key}; der Vertrag in schema/gallery.schema.json legt die Felder fest")
     for key in REQUIRED_ENTRY_KEYS + OPTIONAL_ENTRY_KEYS:
-        if key in entry and key != "tags":
+        if key in entry and key not in ("tags", "learning"):
             check_string(report, entry[key], key, where)
     tags = entry.get("tags")
     if isinstance(tags, list):
@@ -234,6 +234,33 @@ def check_entry(report: Report, entry: object, index: int) -> dict:
     if isinstance(license_id, str) and license_id not in KNOWN_LICENSES:
         report.warn(f"{where}: unbekannte Lizenzkennung {license_id!r}")
     return entry
+
+
+def check_learning(report: Report, examples: list[dict]) -> None:
+    trails: dict[str, list[int]] = {}
+    for entry in examples:
+        if "learning" not in entry:
+            continue
+        data = entry["learning"]
+        name = entry.get("name")
+        if not isinstance(data, dict):
+            report.error(f"{name}: learning ist kein Objekt")
+            continue
+        if data.get("kind") not in ("spiel", "simulation", "zeichnung", "grundlagen") or data.get("control") not in ("maus", "tastatur", "beide", "keine"):
+            report.error(f"{name}: ungültige Art oder Bedienung")
+        tasks = data.get("challenges")
+        if (not isinstance(tasks, list) or len(tasks) != 3 or not all(
+                isinstance(text, str) and text.strip() and len(text) <= 240 for text in tasks) or len(set(tasks)) != 3):
+            report.error(f"{name}: drei verschiedene Aufgaben erforderlich")
+        if "trail" in data or "step" in data:
+            trail, step = data.get("trail"), data.get("step")
+            if not isinstance(trail, str) or not trail.strip() or len(trail) > 80 or type(step) is not int or not 1 <= step <= 500:
+                report.error(f"{name}: ungültiger Lernpfad oder Schritt")
+            else:
+                trails.setdefault(trail, []).append(step)
+    for trail, steps in trails.items():
+        if sorted(steps) != list(range(1, len(steps) + 1)):
+            report.error(f"{trail}: Schritte müssen bei 1 beginnen, eindeutig und lückenlos sein")
 
 
 def check_unique(report: Report, examples: list[dict]) -> None:
@@ -381,6 +408,7 @@ def main() -> int:
     entries = [check_entry(report, entry, index) for index, entry in enumerate(examples)]
     entries = [entry for entry in entries if entry]
     check_unique(report, entries)
+    check_learning(report, entries)
     if args.schema:
         check_schema(report, doc, schema_path)
 

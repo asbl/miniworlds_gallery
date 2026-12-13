@@ -1,0 +1,44 @@
+name: Live-Galerie prüfen
+on:
+  push:
+    branches: [main]
+    paths: [gallery.json]
+  schedule:
+    - cron: '21 5 * * 1'
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: Einzelner Beispiel-Slug (leer für alle)
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gallery-live
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Katalog mit öffentlichen Einträgen vergleichen
+        id: drift
+        env:
+          SLUG: ${{ inputs.slug }}
+        run: python scripts/check_live.py --slug "$SLUG"
+      - name: Player und Editor testen
+        if: ${{ !cancelled() && (github.event_name != 'push' || steps.drift.outcome == 'success') }}
+        env:
+          SLUG: ${{ inputs.slug }}
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          python scripts/check_live.py --browser --slug "$SLUG"

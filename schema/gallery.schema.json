@@ -104,6 +104,22 @@
             "maxLength": 32
           }
         },
+        "learning": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "control", "challenges"],
+          "dependentRequired": {"trail": ["step"], "step": ["trail"]},
+          "properties": {
+            "kind": {"enum": ["spiel", "simulation", "zeichnung", "grundlagen"]},
+            "control": {"enum": ["maus", "tastatur", "beide", "keine"]},
+            "trail": {"type": "string", "minLength": 1, "maxLength": 80},
+            "step": {"type": "integer", "minimum": 1, "maximum": 500},
+            "challenges": {
+              "type": "array", "minItems": 3, "maxItems": 3, "uniqueItems": true,
+              "items": {"type": "string", "minLength": 1, "maxLength": 240}
+            }
+          }
+        },
         "repo_path": {
           "description": "Pfad innerhalb des Submoduls, wenn ein Repository mehrere Beispiele enthält (Skizzen-Sammlung). Datei- oder Verzeichnispfad relativ zu path: ohne führenden Schrägstrich, ohne Rückverweise und ohne Segmente, die der Consumer ablehnt (scripts/validate_catalog.py prüft zusätzlich .git-Segmente).",
           "type": "string",
